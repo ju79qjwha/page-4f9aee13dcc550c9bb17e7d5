@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "efbc0981fb68ded0dd1d6fb3",
+  "owner": "ju79qjwha",
+  "repo": "page-4f9aee13dcc550c9bb17e7d5",
+  "title": "隔壁西站",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4f9aee13dcc550c9bb17e7d5",
+      "a": "隔壁西站",
+      "b": "2027官方最新地址导航",
+      "entity": "隔壁西站",
+      "brand": "隔壁西站",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3526f31a0a62a15bf922d6a56e9e2fd05300a9375e01b2287dedb04e311dcbef",
+      "content": {
+        "primary_entity": "隔壁西站",
+        "keyword1": "隔壁西站",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，专注为跨境访问场景提供稳定加速线路，套餐按流量、设备数与节点类型划分，覆盖基础流媒体到 IPLC 专线游戏优化。基础版适合轻量浏览，旗舰版兼顾多设备与原生解锁，团队版面向高带宽与定制路由需求。选择时先确认常用设备数量与月流量，再对照计费周期决定月付或年付。",
+          "AI_HERO_SUBTITLE": "选对套餐，跨境访问更顺畅",
+          "AI_HERO_INTRO": "隔壁西站为多设备用户提供海外网络加速订阅，线路按使用场景区分，套餐覆盖个人日常浏览、影音解锁与游戏专线优化。用户可根据设备数量、月流量和预算，在基础版、旗舰版与团队版之间选择，并通过对应客户端导入订阅配置使用。",
+          "AI_VISUAL_TITLE": "隔壁西站，加速由你选",
+          "AI_HIGHLIGHT_1": "三档套餐按设备与流量划分",
+          "AI_HIGHLIGHT_2": "年付方案价格更优",
+          "AI_HIGHLIGHT_3": "客户端覆盖主流桌面与移动平台",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURES_INTRO": "结合设备数量、月流量与使用场景，快速定位合适的档位。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量定套餐",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB 极速流量。",
+          "AI_FEATURE_TITLE_3": "按周期省费用",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付价格更优，基础版年付 150 元、旗舰版 350 元、团队版 850 元。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，并在客户端内导入订阅配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版、旗舰版与团队版在流量、设备数和节点能力上逐级提升，可依实际需求对比选择。",
+          "AI_GUIDE_TITLE": "使用三步",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，按设备实际情况逐步操作。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量、月流量与场景，在基础版、旗舰版、团队版中选定档位。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统版本与客户端类型，核对套餐支持的在线设备数量。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅，完成连接后即可开始使用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_CLOSING_TITLE": "选好套餐，顺畅接入",
+          "AI_CLOSING_TEXT": "对照设备与流量需求选定档位，按客户端文档完成订阅配置即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版适合单人轻量使用，旗舰版适合多设备与流媒体需求，团队版面向小团队高流量场景。先估算每月流量和同时在线设备数，再对照套餐权益选择。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出限制时，多出的设备会无法同时连接，可升级套餐解决。",
+          "AI_FAQ_ANSWER_3": "在客户端中找到订阅导入入口，粘贴订阅地址后更新即可。不同客户端菜单名称略有差异，可参考客户端自带文档操作。",
+          "AI_FAQ_ANSWER_4": "按年付比按月付更划算：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。如果确定长期使用，年付能省下数月费用。",
+          "AI_FAQ_ANSWER_5": "在套餐列表里比较流量、设备数、线路类型与价格。基础版用普通节点池，旗舰版有 IPLC 专线和流媒体解锁，团队版带 VIP 高带宽节点和企业定制路由。",
+          "AI_FAQ_QUESTION_1": "怎么判断自己适合哪个套餐？",
+          "AI_FAQ_QUESTION_2": "不同套餐支持的设备数量是多少？",
+          "AI_FAQ_QUESTION_3": "订阅地址在客户端里怎么配置？",
+          "AI_FAQ_QUESTION_4": "按年付和按月付有什么区别？",
+          "AI_FAQ_QUESTION_5": "套餐里的线路类型有什么不同？",
+          "AI_FAQ_TITLE": "套餐与配置常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lmkagr.cn",
+    "host": "lmkagr.cn"
+  },
+  "file_hashes": {
+    "index.html": "e5d7e40d4e36ec648df647c951e3bba6169077d84fed453a3a545b2978df99d8",
+    "sitemap.xml": "b091bf6706d9f967cae40f963c9a2820f126f1365b4d7205cc7141ef68efc408",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "42623513eb93cdf5b2a33892c3c4ec15749568fb9dbd0d764c8e0be9617c00f9",
+    "robots.txt": "4a35f2ab0a28a086cd33cc9d0b6012cdba146ba970607b610340c071da2baa26",
+    "756f4b17b5c17b9f7ae7453afd377da7.txt": "aa5f2621c36a8569ac8136885269ea1d290da871ed7747e6dfe242652bac47aa"
+  },
+  "revision": "ce14f9c6c13257feba8fbe4ee594a3901950108a505a30e7a61a0d2738fd33cb"
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lmkagr.cn/sitemap.xml
